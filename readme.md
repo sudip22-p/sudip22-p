@@ -29,13 +29,6 @@ I'm a Software Engineer with 2+ years of professional experience building produc
 - 🚀 CI/CD automation and Google Play / App Store publishing
 - 📫 [Email me](mailto:paudelsudip555@gmail.com) or [tell me about your project](https://sudippdl.com.np/hire-me)
 
-## What I do
-
-- **Cross-platform apps:** Flutter apps for Android and iOS, built with maintainable architecture and thoughtful performance.
-- **MVPs for startups:** Focused first releases with foundations designed to grow without a rewrite.
-- **Firebase and backend integrations:** Authentication, Firestore, push notifications, Remote Config, Crashlytics, and REST APIs.
-- **Store releases:** CI/CD, release preparation, publishing, and post-release improvements.
-
 ## Tech stack
 
 <p>
@@ -79,12 +72,11 @@ I'm a Software Engineer with 2+ years of professional experience building produc
 ## GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sudip22-p&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Sudip's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudip22-p&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudip22-p&theme=github_dark" alt="GitHub profile summary">
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sudip22-p&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=sudip22-p&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </div>
 
 ## Contribution snake
@@ -93,11 +85,9 @@ I'm a Software Engineer with 2+ years of professional experience building produc
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
-    <img alt="A snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
-
-The snake is updated daily by [GitHub Actions](https://github.com/sudip22-p/sudip22-p/actions/workflows/snake.yml). Run the workflow once from the **Actions** tab to publish the images for the first time.
 
 ---
 
