@@ -79,13 +79,13 @@ I'm a Software Engineer with 2+ years of professional experience building produc
   <img src="https://streak-stats.demolab.com?user=sudip22-p&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </div>
 
-## Contribution snake
+## Code in motion
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg?v=1">
+    <img alt="Contribution animation" src="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg?v=1">
   </picture>
 </div>
 
