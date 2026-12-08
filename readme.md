@@ -1,122 +1,112 @@
-<h1 align="center">Hello, It's Sudip Paudel</h1>
-<h3 align="center">Mobile App Developer · Android & iOS</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudip22-p&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
----
-
-## 🌟 About Me
-- 💻 Explore my work: [GitHub](https://github.com/sudip22-p)
-- 🌐 Personal website: [sudippdl.com.np](https://sudippdl.com.np/)
-- 📫 Reach me at **paudelsudip555@gmail.com**
-- ⚡ 2+ years building high-performance Mobile apps for Android & iOS
-
----
-
-## 📩 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/sudip-pdl/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://sudippdl.com.np/">
-    <img src="https://img.shields.io/badge/Website-4285F4?logo=google-chrome&logoColor=white" alt="Website">
-  </a>
-</p>
-
----
-
-## 🛠 Tech Stack & Skills
-
-<p align="center">
-  <!-- Flutter & Dart -->
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-</p>
-
-<p align="center">
-  <!-- Architecture & State Management -->
-  <img src="https://img.shields.io/badge/Clean_Architecture-673AB7?style=flat-square" alt="Clean Architecture" />
-  <img src="https://img.shields.io/badge/SOLID_Principles-6A1B9A?style=flat-square" alt="SOLID Principles" />
-  <img src="https://img.shields.io/badge/BLoC-FF6D00?style=flat-square" alt="BLoC" />
-  <img src="https://img.shields.io/badge/GetX-8BC34A?style=flat-square" alt="GetX" />
-  <img src="https://img.shields.io/badge/Provider-0288D1?style=flat-square" alt="Provider" />
-</p>
-
-<p align="center">
-  <!-- Firebase Services -->
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/FCM-FFCA28?style=flat-square" alt="Firebase Cloud Messaging" />
-  <img src="https://img.shields.io/badge/Remote_Config-FF8F00?style=flat-square" alt="Remote Config" />
-  <img src="https://img.shields.io/badge/Crashlytics-E53935?style=flat-square" alt="Crashlytics" />
-</p>
-
-<p align="center">
-  <!-- Media & Real-time -->
-  <img src="https://img.shields.io/badge/LiveKit-00897B?style=flat-square" alt="LiveKit" />
-  <img src="https://img.shields.io/badge/audioplayers-5E35B1?style=flat-square" alt="audioplayers" />
-  <img src="https://img.shields.io/badge/just__audio-7B1FA2?style=flat-square" alt="just_audio" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square" alt="FFmpeg" />
-  <img src="https://img.shields.io/badge/Flame_Engine-E65100?style=flat-square" alt="Flame Engine" />
-  <img src="https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleads&logoColor=white" alt="AdMob" />
-</p>
-
-<p align="center">
-  <!-- Local Storage & Offline -->
-  <img src="https://img.shields.io/badge/Hive-F9A825?style=flat-square" alt="Hive" />
-  <img src="https://img.shields.io/badge/SharedPreferences-4285F4?style=flat-square" alt="Shared Preferences" />
-  <img src="https://img.shields.io/badge/Offline--First-43A047?style=flat-square" alt="Offline First" />
-  <img src="https://img.shields.io/badge/Secure_Storage-1565C0?style=flat-square" alt="Secure Storage" />
-</p>
-
-<p align="center">
-  <!-- Backend & APIs -->
-  <img src="https://img.shields.io/badge/REST_API-FF5722?style=flat-square" alt="REST API" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Cloudinary-29303B?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-</p>
-
-<p align="center">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-</p>
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</p>
-
-<p align="center">
-  <!-- DevOps & Deployment -->
-  <img src="https://img.shields.io/badge/CI%2FCD-1976D2?style=flat-square" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Play_Store-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Play Store" />
-  <img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" />
-</p>
-
-<p align="center">
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
-
-## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudip22-p&show_icons=true&theme=tokyonight" width="48%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudip22-p&layout=compact&theme=tokyonight" width="48%" alt="Top Languages">
+
+# Hi, I'm Er. Sudip Paudel 👋
+
+### Software Engineer · Flutter Developer · Android & iOS
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+Flutter+apps+that+ship;Production-ready%2C+offline-first+mobile+experiences;From+first+build+to+store+release)](https://git.io/typing-svg)
+
+[![Available for projects](https://img.shields.io/badge/Available%20for-New%20Projects-2ea44f?style=for-the-badge)](https://sudippdl.com.np/hire-me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sudippdl.com.np-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sudippdl.com.np/)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-555555?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1dgJ3XAEOhTix4rkZSfciy0DmOp-Huc-Q/view?usp=sharing)
+
+📍 Pokhara, Nepal
+
+**10+ apps shipped** · **2+ years building** · **Android & iOS**
+
 </div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudip22-p" alt="GitHub Streak" />
+---
+
+## About me
+
+I'm a Software Engineer with 2+ years of professional experience building production Flutter apps for startups and businesses. I focus on offline-first experiences, maintainable architecture, performance, and taking apps from the first build through store release.
+
+- 🎓 B.E. in Software Engineering, Pokhara University
+- 📱 Cross-platform development with Flutter and Dart
+- 🧱 Clean Architecture, SOLID principles, and BLoC, GetX, or Provider
+- ☁️ Firebase, REST API integrations, and offline-first data with Hive
+- 🚀 CI/CD automation and Google Play / App Store publishing
+- 📫 [Email me](mailto:paudelsudip555@gmail.com) or [tell me about your project](https://sudippdl.com.np/hire-me)
+
+## What I do
+
+- **Cross-platform apps:** Flutter apps for Android and iOS, built with maintainable architecture and thoughtful performance.
+- **MVPs for startups:** Focused first releases with foundations designed to grow without a rewrite.
+- **Firebase and backend integrations:** Authentication, Firestore, push notifications, Remote Config, Crashlytics, and REST APIs.
+- **Store releases:** CI/CD, release preparation, publishing, and post-release improvements.
+
+## Tech stack
+
+<p>
+  <strong>Mobile development</strong><br>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/BLoC-FF6D00?style=for-the-badge" alt="BLoC">
+  <img src="https://img.shields.io/badge/GetX-8BC34A?style=for-the-badge" alt="GetX">
+  <img src="https://img.shields.io/badge/Provider-0288D1?style=for-the-badge" alt="Provider">
+  <img src="https://img.shields.io/badge/Hive-FFC107?style=for-the-badge" alt="Hive">
+  <img src="https://img.shields.io/badge/Dio-0175C2?style=for-the-badge" alt="Dio">
+  <img src="https://img.shields.io/badge/LiveKit-00897B?style=for-the-badge" alt="LiveKit">
+  <img src="https://img.shields.io/badge/Flame-FF6F00?style=for-the-badge" alt="Flame">
 </p>
+
+<p>
+  <strong>Architecture, cloud, and delivery</strong><br>
+  <img src="https://img.shields.io/badge/Clean_Architecture-673AB7?style=for-the-badge" alt="Clean Architecture">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Offline--first-43A047?style=for-the-badge" alt="Offline-first">
+  <img src="https://img.shields.io/badge/CI%2FCD-1976D2?style=for-the-badge" alt="CI/CD">
+  <img src="https://img.shields.io/badge/Codemagic-304FFE?style=for-the-badge" alt="Codemagic">
+  <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" alt="Fastlane">
+  <img src="https://img.shields.io/badge/Store_Publishing-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Store publishing">
+</p>
+
+<p>
+  <strong>Backend and other tools</strong><br>
+  <img src="https://img.shields.io/badge/REST_APIs-FF5722?style=for-the-badge" alt="REST APIs">
+  <img src="https://img.shields.io/badge/Python%20%2F%20Django-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python and Django">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+## GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sudip22-p&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Sudip's GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudip22-p&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=sudip22-p&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</div>
+
+## Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
+    <img alt="A snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/sudip22-p/sudip22-p/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+The snake is updated daily by [GitHub Actions](https://github.com/sudip22-p/sudip22-p/actions/workflows/snake.yml). Run the workflow once from the **Actions** tab to publish the images for the first time.
+
+---
+
+<div align="center">
+
+### Let's build your app.
+
+[![Website](https://img.shields.io/badge/Start_a_project-Visit_my_portfolio-0A66C2?style=for-the-badge)](https://sudippdl.com.np/hire-me)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/er_sudippaudel/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudip-pdl/)
+
+</div>
