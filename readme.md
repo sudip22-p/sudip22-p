@@ -4,30 +4,21 @@
 
 ### Software Engineer · Flutter Developer · Android & iOS
 
+Building production Flutter apps for startups and businesses: offline-first, maintainable, and ready for store release.
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+Flutter+apps+that+ship;Production-ready%2C+offline-first+mobile+experiences;From+first+build+to+store+release)](https://git.io/typing-svg)
 
 [![Available for projects](https://img.shields.io/badge/Available%20for-New%20Projects-2ea44f?style=for-the-badge)](https://sudippdl.com.np/hire-me)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sudippdl.com.np-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sudippdl.com.np/)
 [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-555555?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1dgJ3XAEOhTix4rkZSfciy0DmOp-Huc-Q/view?usp=sharing)
 
-📍 Pokhara, Nepal
+[✉️ Email me](mailto:paudelsudip555@gmail.com) · [💬 Tell me about your project](https://sudippdl.com.np/hire-me)
+
+📍 Pokhara, Nepal · 🎓 B.E. in Software Engineering, Pokhara University
 
 **10+ apps shipped** · **2+ years building** · **Android & iOS**
 
 </div>
-
----
-
-## About me
-
-I'm a Software Engineer with 2+ years of professional experience building production Flutter apps for startups and businesses. I focus on offline-first experiences, maintainable architecture, performance, and taking apps from the first build through store release.
-
-- 🎓 B.E. in Software Engineering, Pokhara University
-- 📱 Cross-platform development with Flutter and Dart
-- 🧱 Clean Architecture, SOLID principles, and BLoC, GetX, or Provider
-- ☁️ Firebase, REST API integrations, and offline-first data with Hive
-- 🚀 CI/CD automation and Google Play / App Store publishing
-- 📫 [Email me](mailto:paudelsudip555@gmail.com) or [tell me about your project](https://sudippdl.com.np/hire-me)
 
 ## Tech stack
 
